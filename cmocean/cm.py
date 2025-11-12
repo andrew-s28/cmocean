@@ -16,7 +16,7 @@ from matplotlib import colors
 import matplotlib as mpl
 from packaging.version import Version
 from importlib.metadata import version
-from . import tools
+import tools
 
 # Location of rgb files
 datadir = os.path.join(os.path.split(__file__)[0], 'rgb')
